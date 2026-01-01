@@ -16,4 +16,4 @@
 
 ### Sora 2 : Generate marketing videos 
 
-Gamma.app : deploy landing page 
+### Gamma.app : deploy landing page 
